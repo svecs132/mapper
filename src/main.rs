@@ -24,7 +24,10 @@ fn main() {
 
     let output = layout.render_mapping();
 
-    let mut out_file = fs::File::create("mapping.svg").expect("Failed to open output file");
+    fs::create_dir_all("./output").expect("Failed to create output directory");
+
+    let mut out_file =
+        fs::File::create("./output/mapping.svg").expect("Failed to open output file");
     out_file
         .write_all(output.as_bytes())
         .expect("Failed to write output to file");
@@ -32,17 +35,17 @@ fn main() {
     Command::new("magick")
         .arg("-verbose")
         .args(["-background", "transparent"])
-        .args(["mapping.svg", "mapping.png"])
+        .args(["./output/mapping.svg", "./output/mapping.png"])
         .spawn()
-        .expect("Failed to spawn 'magick'")
+        .expect("Failed to spawn magick")
         .wait()
-        .expect("Failed to wait for 'magick'");
+        .expect("Failed to wait for magick");
 
-    fs::remove_file("mapping.svg").expect("Failed to remove file");
+    fs::remove_file("./output/mapping.svg").expect("Failed to remove file");
 
     let output = layout.render_mask();
 
-    let mut out_file = fs::File::create("mask.svg").expect("Failed to open output file");
+    let mut out_file = fs::File::create("./output/mask.svg").expect("Failed to open output file");
     out_file
         .write_all(output.as_bytes())
         .expect("Failed to write output to file");
@@ -50,11 +53,11 @@ fn main() {
     Command::new("magick")
         .arg("-verbose")
         .args(["-background", "transparent"])
-        .args(["mask.svg", "mask.png"])
+        .args(["./output/mask.svg", "./output/mask.png"])
         .spawn()
-        .expect("Failed to spawn 'magick'")
+        .expect("Failed to spawn magick")
         .wait()
-        .expect("Failed to wait for 'magick'");
+        .expect("Failed to wait for magick");
 
-    fs::remove_file("mask.svg").expect("Failed to remove file");
+    fs::remove_file("./output/mask.svg").expect("Failed to remove file");
 }

@@ -1,5 +1,6 @@
 target/
 
 # generated files
+output/
 *.svg
 *.png
