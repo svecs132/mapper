@@ -1,0 +1,5 @@
+target/
+
+# generated files
+*.svg
+*.png
