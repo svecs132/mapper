@@ -1,0 +1,76 @@
+title = "Example Project"
+
+[options]
+output_dir = "output"
+mapping_file = "Example - mapping.png"
+mask_file = "Example - mask.png"
+
+[canvas]
+width = 3328
+height = 1280
+
+[[screens]]
+width = 640
+height = 896
+x = 0
+y = 0
+
+[[screens]]
+width = 128
+height = 1280
+x = 640
+y = 0
+
+[[screens]]
+width = 128
+height = 1152
+x = 768
+y = 0
+
+[[screens]]
+width = 1536
+height = 640
+x = 896
+y = 384
+
+[[screens]]
+width = 128
+height = 384
+x = 896
+y = 0
+
+[[screens]]
+width = 128
+height = 384
+x = 1024
+y = 0
+
+[[screens]]
+width = 128
+height = 384
+x = 1152
+y = 0
+
+[[screens]]
+width = 128
+height = 384
+x = 1280
+y = 0
+
+[[screens]]
+width = 128
+height = 1152
+x = 2432
+y = 0
+
+[[screens]]
+width = 128
+height = 1280
+x = 2560
+y = 0
+
+[[screens]]
+width = 640
+height = 896
+x = 2688
+y = 0

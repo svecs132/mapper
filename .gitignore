@@ -4,3 +4,6 @@ target/
 output/
 *.svg
 *.png
+
+*.map
+!example.map
