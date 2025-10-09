@@ -176,7 +176,7 @@ impl Project {
                 screen.pos_x + screen.size_x / 2,
                 screen.pos_y + screen.size_y / 2 - 6,
                 if self.options.show_labels {
-                    screen.name.clone().unwrap_or(format!("Screen {}\n", i+1))
+                    screen.name.clone().unwrap_or(format!("Screen {}", i+1)) + "\n"
                 } else {
                     "".into()
                 },
