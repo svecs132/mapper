@@ -1,0 +1,3 @@
+[tools]
+imagemagick = "latest"
+rust = "latest"

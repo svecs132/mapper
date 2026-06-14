@@ -1,76 +1,81 @@
-title = "Example Project"
+title = "Example"
 
 [options]
 output_dir = "output"
-mapping_file = "Example - mapping.png"
-mask_file = "Example - mask.png"
 
 [canvas]
-width = 3328
-height = 1280
-
-[[screens]]
-width = 640
-height = 896
-x = 0
-y = 0
-
-[[screens]]
-width = 128
-height = 1280
-x = 640
-y = 0
-
-[[screens]]
-width = 128
+width = 4992
 height = 1152
-x = 768
-y = 0
 
 [[screens]]
-width = 1536
-height = 640
-x = 896
-y = 384
-
-[[screens]]
-width = 128
-height = 384
-x = 896
-y = 0
-
-[[screens]]
-width = 128
-height = 384
-x = 1024
-y = 0
-
-[[screens]]
-width = 128
-height = 384
+name = "STRIP TOP"
+width = 2688
+height = 192
 x = 1152
 y = 0
+cab_width = 192
+cab_height = 192
 
 [[screens]]
-width = 128
-height = 384
-x = 1280
-y = 0
+name = "STRIP L OUT"
+width = 192
+height = 960
+x = 0
+y = 192
+cab_width = 192
+cab_height = 192
 
 [[screens]]
-width = 128
-height = 1152
-x = 2432
-y = 0
+name = "STRIP L MID"
+width = 384
+height = 960
+x = 576
+y = 192
+cab_width = 192
+cab_height = 192
 
 [[screens]]
-width = 128
-height = 1280
-x = 2560
-y = 0
+name = "MAIN L"
+width = 960
+height = 960
+x = 1152
+y = 192
+cab_width = 192
+cab_height = 192
 
 [[screens]]
-width = 640
-height = 896
-x = 2688
-y = 0
+name = "STRIP MID"
+width = 384
+height = 960
+x = 2304
+y = 192
+cab_width = 192
+cab_height = 192
+
+[[screens]]
+name = "MAIN R"
+width = 960
+height = 960
+x = 2880
+y = 192
+cab_width = 192
+cab_height = 192
+
+[[screens]]
+name = "STRIP R MID"
+width = 384
+height = 960
+x = 4032
+y = 192
+cab_width = 192
+cab_height = 192
+
+[[screens]]
+name = "STRIP R OUT"
+width = 192
+height = 960
+x = 4800
+y = 192
+cab_width = 192
+cab_height = 192
+
